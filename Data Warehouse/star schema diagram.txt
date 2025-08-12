@@ -1,0 +1,24 @@
+                    +----------------+
+                    |   fact_sales   |
+                    +----------------+
+                    | PK: sale_id    |
+                    | FK: product_id |
+                    | FK: customer_id|
+                    | FK: time_id    |
+                    | quantity       |
+                    | unit_price     |
+                    | total_sale_amt |
+                    +----------------+
+                            /|\
+             _______________|_______________
+            |                |              |
++-------------------+ +-------------------+ +-------------------+
+|    dim_product    | |    dim_customer   | |      dim_time     |
++-------------------+ +-------------------+ +-------------------+
+| PK: product_id    | | PK: customer_id   | | PK: time_id       |
+| product_name      | | customer_name     | | date              |
+| category          | | region            | | day               |
+| subcategory (opt) | | city (opt)        | | month             |
++-------------------+ | loyalty_status    | | quarter           |
+                      +-------------------+ | year              |
+                                            +-------------------+
